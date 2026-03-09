@@ -1,0 +1,1 @@
+# SEKURO18_Ardi-Khalifah-Azis_13325034
